@@ -1,0 +1,452 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    overflow-x: hidden;
+    background-color: black;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+
+}
+
+.main {
+    width: 100%;
+    min-height: 90vh;
+    background-image: url(asserts/banner.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+
+
+.effect {
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 100vh;
+    width: 100%;
+    box-shadow: inset 0px 0px 60vw 20px black;
+
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 39vw;
+
+
+}
+
+.button {
+    display: flex;
+    gap: 10px;
+}
+
+.nav>span>img {
+    width: 147px;
+    transform: scale(1.3);
+    padding: 20px;
+
+}
+
+.nav span {
+    margin-top: 12px;
+}
+
+.btn_lang_btn {
+    padding: 5px 14px 5px 14px;
+    color: white;
+    margin-left: 10px;
+    transform: scale(1.1);
+    background-color: rgba(46, 42, 42, 0.5);
+    cursor: pointer;
+    border: 1px solid white;
+    border-radius: 4px;
+    font-size: 15px;
+
+}
+
+.btn_sign_btn {
+    padding: 5px 14px 5px 14px;
+    color: white;
+    background-color: rgb(183, 39, 39);
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-left: 15px;
+    transform: scale(1.2);
+}
+
+.mainheading_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 10vh;
+}
+
+.mainheading {
+    width: 35vw;
+    color: white;
+    padding: 0px 20px;
+    text-align: center;
+    font-size: 68px;
+    font-weight: bolder;
+    z-index: 10;
+}
+
+.subheading {
+    color: white;
+    text-align: center;
+    padding: 0px 20px 20px 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.sub_subheading {
+    color: white;
+    text-align: center;
+    padding: 0px 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.mail {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.mail input {
+    width: 15vw;
+    height: 4vh;
+    background-color: rgba(46, 42, 42, 0.5);
+    border: 1px solid white;
+    color: white;
+    padding: 17px 13vw 17px 13px;
+    border-radius: 7px;
+    font-size: 20px;
+}
+
+.btn_getstared {
+    background-color: rgb(223, 60, 60);
+    color: white;
+    padding: 8px 38px 8px 38px;
+    font-size: xx-large;
+    font-weight: 500;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.partition {
+    width: 100%;
+    height: 10px;
+    background-color: rgb(41, 39, 39)
+}
+
+.movies_section {
+    background-color: black;
+    color: white;
+}
+
+.trending_txt {
+    padding: 36px 0px 51px 166px;
+    font-size: 30px;
+}
+
+
+.container2 {
+    display: flex;
+    overflow-x: auto;
+    justify-content: center;
+    gap: 50px;
+}
+
+.img img {
+    border-radius: 7px;
+
+}
+
+.txt {
+    color: white;
+    font-size: 30px;
+    padding: 36px 0px 51px 166px;
+
+}
+
+.info_cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.card {
+    width: 350px;
+    height: 300px;
+    border-radius: 30px;
+    background-image: linear-gradient(to bottom right, rgb(12, 6, 85), rgb(43, 14, 14));
+}
+
+.card h2 {
+    margin: 37px 0px 8px 37px;
+    width: 280px;
+
+}
+
+.card h4 {
+    margin-left: 37px;
+    width: 280px;
+}
+
+.card svg {
+    position: relative;
+    top: 45px;
+    left: 254px;
+}
+
+.FAQ_txt {
+    color: white;
+    font-size: 30px;
+    padding: 36px 0px 51px 166px;
+}
+
+.FAQ {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.FAQ_box {
+    background-color: rgb(58, 54, 54);
+    margin-left: -25px;
+    width: 80vw;
+    height: 100px;
+    margin-bottom: 5px;
+    display: flex;
+    gap: 64vw;
+    align-items: center;
+    padding-left: 15px;
+
+}
+
+.FAQ_box_1 {
+    gap: 54.2vw;
+
+}
+
+.FAQ_box_2 {
+    gap: 60.3vw;
+
+}
+
+.FAQ_box_3 {
+    gap: 62.7vw;
+
+}
+
+.FAQ_box_4 {
+    gap: 52.3vw;
+
+}
+
+.FAQ_box_5 {
+    gap: 57.8vw;
+
+}
+
+.FAQ_box_txt {
+    font-size: xx-large;
+}
+
+.FAQ_box_plus {
+    font-size: 70px;
+    font-weight: 200;
+}
+
+.sub_subheading_2 {
+    color: white;
+    text-align: center;
+    padding: 0px 20px;
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+
+.mail_2 {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.mail_2 input {
+    width: 20vw;
+    height: 4vh;
+    background-color: rgba(46, 42, 42, 0.5);
+    border: 1px solid white;
+    color: white;
+    padding: 17px 13vw 17px 13px;
+    border-radius: 7px;
+    font-size: 20px;
+}
+
+.btn_getstared_2 {
+    background-color: rgb(223, 60, 60);
+    color: white;
+    padding: 8px 38px 8px 38px;
+    font-size: xx-large;
+    font-weight: 500;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    margin-top: 70px;
+}
+
+.footer span {
+    padding-left: 166px;
+    font-size: larger;
+    font-weight: 300;
+}
+
+.footer span a {
+    color: white;
+
+}
+
+.end {
+    margin-top: 50px;
+    margin-bottom: 70px;
+    margin-left: 166px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+}
+
+.end li {
+    margin: 10px;
+}
+
+.end li a {
+    color: white;
+    font-weight: 300;
+}
+
+.btn_lang_btn_2 {
+    padding: 5px 14px 5px 14px;
+    color: white;
+    margin-left: 166px;
+    transform: scale(1.1);
+    background-color: rgba(46, 42, 42, 0.5);
+    cursor: pointer;
+    border: 1px solid white;
+    border-radius: 4px;
+    font-size: 15px;
+
+}
+
+.Net_India {
+    color: white;
+    margin-top: 50px;
+    margin-left: 166px;
+    font-weight: 300;
+}
+
+.atlast {
+    color: white;
+    margin-top: 50px;
+    margin-left: 166px;
+    font-weight: 300;
+    margin-bottom: 100px;
+
+}
+
+.atlast a{
+    color: rgb(49, 93, 175);
+}
+@media only screen and (max-width: 740px) {
+    
+    .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav>span>img {
+        width: 100px;
+    }
+
+    .mainheading {
+        font-size: 35px;
+        width: 80vw;
+    }
+
+    .mail {
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .mail input {
+        width: 60vw;
+        height: 4vh;
+    }
+    .container2{
+        flex-direction: column;
+        align-content: center;
+    }
+    .info_cards{
+        flex-direction: column;
+    }
+}
+
+/* @media only screen and (max-height:653px) {
+    .container {
+        gap: 20px;
+    }
+
+    .nav>span>img {
+        width: 100px;
+    }
+
+    .mainheading_box {
+        top: 5vh;
+    }
+
+    .mainheading {
+        font-size: 40px;
+    }
+
+    .subheading {
+        font-size: 20px;
+    }
+
+    .sub_subheading {
+        font-size: 20px;
+    }
+
+    .mail {
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .mail input {
+        width: 45vw;
+        height: 4vh;
+    }
+} */
